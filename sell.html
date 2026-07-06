@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sell House</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            background:#f2f2f2;
+        }
+
+        .container{
+            width:550px;
+            margin:auto;
+            margin-top:30px;
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0px 0px 10px gray;
+        }
+
+        h1{
+            text-align:center;
+            color:#2c3e50;
+        }
+
+        input, select{
+            width:100%;
+            padding:12px;
+            margin-top:10px;
+            margin-bottom:20px;
+            border:1px solid gray;
+            border-radius:5px;
+            font-size:16px;
+        }
+
+        button{
+            width:100%;
+            padding:14px;
+            background:green;
+            color:white;
+            border:none;
+            border-radius:5px;
+            font-size:18px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:darkgreen;
+        }
+
+        label{
+            font-weight:bold;
+        }
+
+    </style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Sell Your House</h1>
+
+    <form action="/sell"
+          method="POST"
+          enctype="multipart/form-data">
+
+        <!-- SELLER NAME -->
+
+        <label>Seller Full Name</label>
+
+        <input type="text"
+               name="seller_name"
+               placeholder="Enter Full Name"
+               required>
+
+        <!-- CONTACT -->
+
+        <label>Contact Number</label>
+
+        <input type="text"
+               name="contact"
+               placeholder="Enter Contact Number"
+               required>
+
+        <!-- CITY -->
+
+        <label>City</label>
+
+        <input type="text"
+               name="city"
+               placeholder="Enter City"
+               required>
+
+        <!-- ROOMS -->
+
+        <label>Number Of Rooms</label>
+
+        <input type="number"
+               name="rooms"
+               placeholder="Enter Number Of Rooms"
+               min="1"
+               required>
+
+        <!-- BATHROOMS -->
+
+        <label>Bathrooms</label>
+
+        <input type="number"
+               name="bathrooms"
+               placeholder="Enter Bathrooms"
+               min="1"
+               required>
+
+        <!-- BALCONY -->
+
+        <label>Balcony</label>
+
+        <input type="number"
+               name="balcony"
+               placeholder="Enter Balcony Count"
+               min="0"
+               required>
+
+        <!-- SQUARE FEET -->
+
+        <label>Square Feet Area</label>
+
+        <input type="number"
+               name="sqft"
+               placeholder="Minimum 300 Sqft"
+               min="300"
+               max="10000"
+               required>
+
+        <!-- FURNISHED -->
+
+        <label>Furnished Status</label>
+
+        <select name="furnished">
+
+            <option value="Furnished">
+                Furnished
+            </option>
+
+            <option value="Semi-Furnished">
+                Semi-Furnished
+            </option>
+
+            <option value="Unfurnished">
+                Unfurnished
+            </option>
+
+        </select>
+
+        <!-- PRICE -->
+
+        <label>Expected Price (In Lakhs)</label>
+
+        <input type="number"
+               name="price"
+               placeholder="Example: 45"
+               min="1"
+               required>
+
+        <!-- IMAGE -->
+
+        <label>Upload House Image</label>
+
+        <input type="file"
+               name="house_image">
+
+        <!-- BUTTON -->
+
+        <button type="submit">
+            Submit House Details
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

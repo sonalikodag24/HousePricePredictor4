@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Buy Home</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            background:#f2f2f2;
+        }
+
+        .container{
+            width:500px;
+            margin:auto;
+            margin-top:50px;
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0px 0px 10px gray;
+        }
+
+        h2{
+            text-align:center;
+            color:#2c3e50;
+        }
+
+        input, select{
+            width:100%;
+            padding:12px;
+            margin-top:10px;
+            margin-bottom:20px;
+            border-radius:5px;
+            border:1px solid gray;
+            font-size:16px;
+        }
+
+        button{
+            width:100%;
+            padding:12px;
+            background:green;
+            color:white;
+            border:none;
+            border-radius:5px;
+            font-size:18px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:darkgreen;
+        }
+
+        label{
+            font-weight:bold;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Buy Home</h2>
+
+    <form action="/buy" method="POST">
+
+        <!-- BUYER NAME -->
+
+        <label>Buyer Full Name</label>
+
+        <input type="text"
+               name="buyer_name"
+               placeholder="Enter Full Name"
+               required>
+
+        <!-- CONTACT -->
+
+        <label>Contact Number</label>
+
+        <input type="text"
+               name="contact"
+               placeholder="Enter Contact Number"
+               required>
+
+        <!-- CITY -->
+
+        <label>City</label>
+
+        <input type="text"
+               name="city"
+               placeholder="Enter City"
+               required>
+
+        <!-- BUDGET -->
+
+        <label>Budget (In Lakhs)</label>
+
+        <input type="number"
+               name="budget"
+               placeholder="Enter Budget"
+               min="1"
+               required>
+
+        <!-- BHK -->
+
+        <label>Select BHK</label>
+
+        <select name="bhk">
+
+            <option value="1 BHK">
+                1 BHK
+            </option>
+
+            <option value="2 BHK">
+                2 BHK
+            </option>
+
+            <option value="3 BHK">
+                3 BHK
+            </option>
+
+            <option value="4 BHK">
+                4 BHK
+            </option>
+
+        </select>
+
+        <!-- BUTTON -->
+
+        <button type="submit">
+            Get Suggestions
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

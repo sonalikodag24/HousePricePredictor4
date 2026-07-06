@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sell Result</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            background:#f2f2f2;
+        }
+
+        .container{
+            width:700px;
+            margin:auto;
+            margin-top:30px;
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0px 0px 10px gray;
+        }
+
+        h1{
+            text-align:center;
+            color:green;
+        }
+
+        pre{
+            font-size:18px;
+        }
+
+        img{
+            width:100%;
+            border-radius:10px;
+            margin-top:20px;
+        }
+
+        a{
+            text-decoration:none;
+            background:blue;
+            color:white;
+            padding:10px 20px;
+            border-radius:5px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <h1>House Listed Successfully</h1>
+
+    <pre>{{ suggestion }}</pre>
+
+    {% if image %}
+        <img src="{{ url_for('static', filename='uploads/' + image) }}">
+    {% endif %}
+
+    <br><br>
+
+    <a href="/sell">Add Another House</a>
+
+</div>
+
+</body>
+</html>

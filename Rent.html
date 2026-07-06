@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rent Section</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background:#f4f6f9;
+            padding:20px;
+        }
+
+        .container{
+            max-width:800px;
+            margin:auto;
+        }
+
+        .box{
+            background:white;
+            padding:20px;
+            margin-bottom:20px;
+            border-radius:10px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            text-align:center;
+            color:#2563eb;
+        }
+
+        input, select{
+            width:100%;
+            padding:10px;
+            margin:8px 0;
+        }
+
+        button{
+            width:100%;
+            padding:10px;
+            background:#2563eb;
+            color:white;
+            border:none;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#1e40af;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>🏠 Rent System</h2>
+
+    <!-- ================= TENANT FORM ================= -->
+    <div class="box">
+
+        <h3>Find Home (Tenant)</h3>
+
+        <form action="/rent" method="POST">
+
+            <input type="hidden" name="action" value="tenant">
+
+            <input type="text" name="city" placeholder="City" required>
+
+            <input type="number" name="rent" placeholder="Rent in K (e.g. 20)" required>
+
+            <select name="bhk">
+                <option>1 BHK</option>
+                <option>2 BHK</option>
+                <option>3 BHK</option>
+            </select>
+
+            <button type="submit">Find Home</button>
+
+        </form>
+
+    </div>
+
+
+    <!-- ================= OWNER FORM ================= -->
+    <div class="box">
+
+        <h3>List Property (Owner)</h3>
+
+        <form action="/rent" method="POST" enctype="multipart/form-data">
+
+            <input type="hidden" name="action" value="owner">
+
+            <input type="text" name="owner_name" placeholder="Owner Name" required>
+
+            <input type="text" name="city" placeholder="City" required>
+
+            <input type="text" name="room_area" placeholder="Room Area (2BHK / 1200 sqft)" required>
+
+            <input type="number" name="expected_rent" placeholder="Rent in K" required>
+
+            <input type="text" name="contact" placeholder="Contact Number" required>
+
+            <input type="file" name="house_image" required>
+
+            <button type="submit">List Property</button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>

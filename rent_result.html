@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rent Result</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background:#f4f6f9;
+            padding:30px;
+        }
+
+        .box{
+            max-width:800px;
+            margin:auto;
+            background:white;
+            padding:25px;
+            border-radius:12px;
+            box-shadow:0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            text-align:center;
+            color:#2563eb;
+        }
+
+        pre{
+            font-size:15px;
+            line-height:1.6;
+            white-space:pre-line;
+        }
+
+        .img{
+            text-align:center;
+            margin-top:20px;
+        }
+
+        .img img{
+            width:100%;
+            max-width:450px;
+            border-radius:10px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn{
+            text-align:center;
+            margin-top:20px;
+        }
+
+        .btn a{
+            background:#2563eb;
+            color:white;
+            padding:10px 15px;
+            text-decoration:none;
+            border-radius:8px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+
+    <h2>🏠 Rent Analysis Result</h2>
+
+    <!-- TEXT RESULT -->
+    <pre>{{ suggestion }}</pre>
+
+    <!-- IMAGE -->
+    {% if image %}
+    <div class="img">
+        <h3>🏡 Property Image</h3>
+        <img src="{{ url_for('static', filename='uploads/' + image) }}">
+    </div>
+    {% endif %}
+
+    <div class="btn">
+        <a href="/dashboard">⬅ Back to Dashboard</a>
+    </div>
+
+</div>
+
+</body>
+</html>

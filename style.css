@@ -1,0 +1,101 @@
+/* BACKGROUND */
+.dashboard-body{
+    margin:0;
+    font-family:Arial;
+
+    min-height:100vh;
+
+    background:
+    url("https://hips.hearstapps.com/hmg-prod/images/edc100123egan-002-6500742f5feb7.jpg")
+    no-repeat center center/cover;
+
+    position:relative;
+}
+
+/* OVERLAY */
+.dashboard-body::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.65);
+}
+
+/* CONTENT */
+.container{
+    position:relative;
+    z-index:1;
+
+    text-align:center;
+    color:white;
+    padding:40px;
+}
+
+/* TITLE */
+h1{
+    font-size:42px;
+    margin-bottom:30px;
+}
+
+/* ICON ROW */
+.icon-row{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-bottom:25px;
+}
+
+.icon-row button{
+    padding:12px 20px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+}
+
+.icon-row button:hover{
+    background:#1d4ed8;
+}
+
+/* INFO BOX */
+.info-box{
+    max-width:750px;
+    margin:0 auto;
+    padding:20px;
+
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(10px);
+
+    border-radius:12px;
+    text-align:left;
+    line-height:1.6;
+}
+
+/* FORMS */
+.form-box{
+    display:none;
+
+    max-width:400px;
+    margin:20px auto;
+    padding:20px;
+
+    background:white;
+    color:black;
+    border-radius:12px;
+}
+
+.form-box input,
+.form-box select{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+}
+
+.form-box button{
+    width:100%;
+    padding:10px;
+    background:#2563eb;
+    border:none;
+    color:white;
+}

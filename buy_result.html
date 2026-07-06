@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Suggestions</title>
+
+    <style>
+        body{
+            font-family:Arial;
+            background:#f4f6f9;
+            padding:40px;
+        }
+
+        .box{
+            max-width:650px;
+            margin:auto;
+            background:white;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .title{
+            font-size:22px;
+            font-weight:bold;
+            margin-bottom:15px;
+        }
+
+        .line{
+            white-space:pre-line;
+            font-size:15px;
+            line-height:1.6;
+        }
+
+        a{
+            display:inline-block;
+            margin-top:20px;
+            padding:10px 15px;
+            background:#2563eb;
+            color:white;
+            text-decoration:none;
+            border-radius:6px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+
+    <div class="title">🏡 Smart Property Suggestions</div>
+
+    <div class="line">{{ suggestion }}</div>
+
+    <a href="/dashboard">⬅ Back to Dashboard</a>
+
+</div>
+
+</body>
+</html>
